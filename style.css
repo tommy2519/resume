@@ -1,1 +1,9 @@
 
+.left-sidebar {
+  -webkit-box-flex: 1;
+      -ms-flex: 1;
+          flex: 1;
+  background-color: #F4F4F4;
+  color: #444441;
+  padding: 60px 45px;
+}
